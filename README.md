@@ -68,4 +68,19 @@ This project follows a clean architecture pattern, separating the UI from the bu
 -   **Decoupling**: Riverpod decouples the business logic from the UI. The `GameNotifier` has no knowledge of Flutter or the widgets that are using it.
 -   **Simplicity**: It provides a simple and consistent way to access and modify state from anywhere in the widget tree.
 -   **Performance**: Riverpod ensures that only the widgets that depend on a specific piece of state are rebuilt when that state changes, preventing unnecessary UI updates.
--   **Testability**: Since the logic is isolated in `GameNotifier`, it can be easily unit-tested without needing to build a widget tree.
+-   **Testability**: Since the logic is isolated in `GameNotifier`, it can be easily unit-tested without needing to build a widget tree. 
+
+
+
+<img width="472" height="1029" alt="image" src="https://github.com/user-attachments/assets/4edc3dab-f4b8-4b35-aa2f-143810c84cd1" /> 
+
+
+<img width="453" height="1044" alt="image" src="https://github.com/user-attachments/assets/c7f05606-a191-4624-abf3-29670c36d30f" /> 
+
+
+<img width="482" height="978" alt="image" src="https://github.com/user-attachments/assets/c64ac1bb-c277-47f5-a4aa-06b089430f2f" />
+
+
+
+
+
